@@ -35,6 +35,7 @@ m4/lt~obsolete.m4
 /build-aux/missing
 /build-aux/test-driver
 /build-aux/texinfo.tex
+/build-aux/config.rpath
 /INSTALL
 *~
 meta/guile-clutter-1.0.pc
